@@ -8,7 +8,7 @@ A judged-artifact text entry for the make.fun competition
 "Wi-Fi Dies, One Sentence: The Funny Backup Plan". One funny sentence
 spelling out the plan for when Wi-Fi dies completely:
 
-> When the Wi-Fi dies completely, I unplug the router, count to thirty like a hostage negotiator, plug it back in, and if it stays dead, move in with the neighbor whose password is still "password123".
+> When the Wi-Fi dies completely, I unplug the router, apologize, count to thirty like a hostage negotiator, plug it back in, and if it stays dead, declare myself the new roommate of the neighbor whose password is still "password123".
 
 ## Run
 

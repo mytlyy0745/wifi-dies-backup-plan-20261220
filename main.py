@@ -9,9 +9,10 @@ Standard library only.
 import os
 
 ENTRY_TEXT = (
-    'When the Wi-Fi dies completely, I unplug the router, count to thirty '
-    'like a hostage negotiator, plug it back in, and if it stays dead, '
-    'move in with the neighbor whose password is still "password123".'
+    'When the Wi-Fi dies completely, I unplug the router, apologize, '
+    'count to thirty like a hostage negotiator, plug it back in, and if '
+    'it stays dead, declare myself the new roommate of the neighbor '
+    'whose password is still "password123".'
 )
 
 
