@@ -11,7 +11,7 @@ import os
 ENTRY_TEXT = (
     'When the Wi-Fi dies completely, I unplug the router, apologize, '
     'count to thirty like a hostage negotiator, plug it back in, and if '
-    'it stays dead, declare myself the new roommate of the neighbor '
+    'it stays dead, declare myself the neighbor\'s new roommate, '
     'whose password is still "password123".'
 )
 
